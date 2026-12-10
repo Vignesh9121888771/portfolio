@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Batta Vignesh, backend developer</title>
+<meta name="claude:search" content="Portfolio of Batta Vignesh, a backend developer and AI and ML student. Visitors can try a small API-style panel, browse projects and find contact links. Light and dark blueprint-blue design.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef2f9;--ink:#101d42;--soft:#4a5679;--line:#c5cee4;--blue:#2440d8;--on:#fff;--panel:#101d42;--code:#dce6ff;--ok:#6ee0a8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1730;--ink:#e8edfb;--soft:#a7b3d6;--line:#2b3861;--blue:#8da2ff;--on:#0f1730;--panel:#070d1f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1730;--ink:#e8edfb;--soft:#a7b3d6;--line:#2b3861;--blue:#8da2ff;--on:#0f1730;--panel:#070d1f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05}
+nav{display:flex;flex-wrap:wrap;gap:20px;justify-content:flex-end;padding-top:20px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px;align-items:center;padding:56px 0 80px}
+h1{font-size:clamp(3rem,9vw,5.6rem);letter-spacing:-.03em;margin-bottom:20px}
+.hero p{color:var(--soft);max-width:44ch}
+.btn{display:inline-block;margin:26px 12px 0 0;padding:11px 20px;border:2px solid var(--blue);border-radius:6px;text-decoration:none;font-weight:600}
+.btn.fill{background:var(--blue);color:var(--on)}
+.api{background:var(--panel);color:var(--code);border-radius:12px;overflow:hidden;font:14px/1.7 "IBM Plex Mono",ui-monospace,monospace;min-width:0}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid #2b3861}
+.tabs button{flex:1;background:none;border:0;border-bottom:3px solid transparent;color:var(--code);font:inherit;padding:12px 8px;cursor:pointer;white-space:nowrap}
+.tabs button[aria-pressed="true"]{border-bottom-color:var(--ok);color:#fff}
+.status{color:var(--ok);padding:14px 20px 0}
+pre{padding:8px 20px 20px;min-height:270px;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+section{border-top:1px solid var(--line);padding:56px 0}
+h2{font-size:2.2rem;margin-bottom:28px}
+.p{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px 40px;padding:24px 0;border-top:1px solid var(--line)}
+.p h3{font-size:1.45rem}
+.p small{display:block;color:var(--soft);font-size:.9rem;margin-top:6px}
+.p a{margin-right:16px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.cols h3{font-size:1.2rem;margin-bottom:8px}
+.cols p{color:var(--soft)}
+.mail{font:700 clamp(1.3rem,5vw,2.6rem)/1.2 "Bricolage Grotesque",system-ui,sans-serif;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+  <div>
+    <h1>Batta Vignesh</h1>
+    <p>I build backends, and the apps that sit on them. B.Tech student in Artificial Intelligence and Machine Learning, and I lead an internship project at BrandSparkX.</p>
+    <a class="btn fill" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a>
+  </div>
+  <div class="api">
+    <div class="tabs">
+      <button data-k="about" aria-pressed="true">GET /about</button>
+      <button data-k="stack" aria-pressed="false">GET /stack</button>
+      <button data-k="now" aria-pressed="false">GET /now</button>
+    </div>
+    <div class="status">200 OK</div>
+    <pre id="out" aria-live="polite"></pre>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="p">
+    <div><h3>Team Capacity Dashboard</h3><small>React, Express, PostgreSQL, Supabase</small></div>
+    <div><p>Internship project for BrandSparkX, a digital marketing agency, where I’m project lead and backend developer. It plans team workload and project allocation, with JWT sign-in, role-based navigation, CSV export and Gemini suggestions.</p>
+    <a href="https://github.com/Vignesh9121888771/brandsparkx-dashboard" target="_blank" rel="noopener">Code</a><a href="https://brandsparkx-dashboard.vercel.app" target="_blank" rel="noopener">Live site</a></div>
+  </article>
+  <article class="p">
+    <div><h3>AI Question Generator</h3><small>Python, Gemini API</small></div>
+    <div><p>Generates questions and turns them into an interactive quiz that hides each answer until you submit yours.</p>
+    <a href="https://github.com/Vignesh9121888771/question-generator-corrected" target="_blank" rel="noopener">Code</a></div>
+  </article>
+  <article class="p">
+    <div><h3>AI Study Assistant</h3><small>Python, Gradio, Gemini API</small></div>
+    <div><p>An interactive study helper that runs in the browser.</p>
+    <a href="https://github.com/Vignesh9121888771/study-assistant-main" target="_blank" rel="noopener">Code</a></div>
+  </article>
+  <article class="p">
+    <div><h3>AI Call Summary Generator</h3><small>HTML, Claude API</small></div>
+    <div><p>Turns messy telecaller notes into a structured CRM summary: client, requirement, interest level, budget and timeline.</p>
+    <a href="https://github.com/Vignesh9121888771/ai-call-summary-generator" target="_blank" rel="noopener">Code</a></div>
+  </article>
+  <article class="p">
+    <div><h3>Sports Store Prototype</h3><small>JavaScript, Next.js</small></div>
+    <div><p>A prototype of a dynamic sports store, modelled on how real store websites work.</p>
+    <a href="https://github.com/Vignesh9121888771/sports_store_prototype" target="_blank" rel="noopener">Code</a></div>
+  </article>
+  <article class="p">
+    <div><h3>Study Spot Cafe Backend</h3><small>Node.js</small></div>
+    <div><p>A server for a study cafe, organised into routes, configuration, database and tests.</p>
+    <a href="https://github.com/Vignesh9121888771/Backend_Study_Spot_Cafe" target="_blank" rel="noopener">Code</a></div>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="cols">
+    <div><h3>Languages</h3><p>JavaScript, Python, C++, SQL</p></div>
+    <div><h3>Backend and data</h3><p>Node.js, Express, Flask, PostgreSQL, MySQL, MongoDB</p></div>
+    <div><h3>Frontend and tools</h3><p>React, Vite, Git, Vercel, Render, Ollama</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <a class="mail" href="mailto:b.vignesh021a@gmail.com">b.vignesh021a@gmail.com</a>
+  <p><a class="btn" href="https://github.com/Vignesh9121888771" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/vignesh-b-ab62a2374/" target="_blank" rel="noopener">LinkedIn</a></p>
+</section>
+</div>
+<script>
+const data={
+ about:{name:"Batta Vignesh",role:"Backend developer",studying:"B.Tech, AI and ML",college:"Aurora Higher Education and Research Academy",location:"Bhongir, India"},
+ stack:{server:["Node.js","Express","Flask"],database:["PostgreSQL","MySQL","MongoDB"],client:["React","Vite"],ai:["Gemini API","Claude API","Ollama"]},
+ now:{internship:"Team Capacity Dashboard at BrandSparkX",coursework:"Data Structures using C++",hobby:"Running local AI models"}
+};
+const out=document.getElementById("out"),btns=document.querySelectorAll(".tabs button");
+function show(k){out.textContent=JSON.stringify(data[k],null,2);btns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k))}
+btns.forEach(b=>b.onclick=()=>show(b.dataset.k));
+show("about");
+</script>
+</body>
+</html>
